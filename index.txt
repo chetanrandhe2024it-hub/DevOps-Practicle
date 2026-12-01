@@ -1,0 +1,8 @@
+Git is a free, open-source distributed version
+control system (DVCS) used to track changes in
+source code and other files over time. Created 
+by Linus Torvalds in 2005 for Linux kernel
+development, it allows developers to save
+napshots of their projects, revert to
+earlier versions, and collaborate without 
+overwriting each other's
