@@ -2,19 +2,18 @@ name: CI Pipeline
 
 on:
   push:
-  branches: [ main ]
+    branches: [ main ]
   pull_request:
-  branches: [ main ]
-  jobs:
+    branches: [ main ]
+
+jobs:
   build-and-test:
-  runs-on: ubuntu-latest
-  steps:
-  - name: Checkout code
-  uses: actions/checkout@v4
-  - name: Set up Python
-  uses: actions/setup-python@v5
-  with:
-  python-version: '3.12'
-  run: pip install -r requirements.txt
-  - name: Run tests
-  run: pytest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Compile C++ code
+        run: g++ home.cpp -o home
+      - name: Run compiled program
+        run: ./home
+
